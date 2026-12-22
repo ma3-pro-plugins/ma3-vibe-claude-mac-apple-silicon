@@ -15,11 +15,11 @@
       },
       "source": {
         "source": "archive",
-        "url": "https://shop.ma3-pro-plugins.com/agent-plugins/claude/0.3.1/ma3-vibe-0.3.1-mac-apple-silicon.zip",
-        "sha256": "068a27a34c606bd3ab1f6790e36b3e3d69d3a6a778c26c0a5eddb3d2b6e09444"
+        "url": "https://shop.ma3-pro-plugins.com/agent-plugins/claude/0.4.0/ma3-vibe-0.4.0-mac-apple-silicon.zip",
+        "sha256": "f8a453401fb8f46c2bc5b8e4f021b00a7c28212a015d0cf91b6424600b96e34f"
       },
       "description": "Work on a grandMA3 show with Claude Code: MA3 Vibe's grandMA3 knowledge base, and your console or onPC through bridge-server on this computer. For a Mac with an Apple chip only.",
-      "version": "0.3.1"
+      "version": "0.4.0"
     }
   ]
 }
